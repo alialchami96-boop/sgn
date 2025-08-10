@@ -1,0 +1,1 @@
+Android folder placeholder for FlutLab. Replace with platform files if needed.

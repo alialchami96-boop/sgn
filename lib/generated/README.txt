@@ -1,0 +1,1 @@
+This folder will contain generated localization files after running `flutter gen-l10n`.
